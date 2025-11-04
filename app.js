@@ -4,10 +4,10 @@ function searchCar() {
       let filter = input.value.toLowerCase();
 
       let rows = document.getElementsByTagName("tr");
-
+  
       for (let i = 1; i < rows.length; i++) {
         let row = rows[i];
-        let text = row.textContent.toLowerCase();
+        let text = row.innerHTML.toLowerCase();
 
         if (text.indexOf(filter) > -1) {
           row.style.display = "";
@@ -16,3 +16,4 @@ function searchCar() {
         }
       }
     }
+    
